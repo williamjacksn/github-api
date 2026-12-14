@@ -3,7 +3,7 @@ name = "github-api"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "httpx>=0.29.0",
 ]
